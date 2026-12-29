@@ -1,38 +1,561 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Men &amp; Aging | Tony Harkins</title>
-<meta content="Preserved verbatim from tonyharkins.net/men-aging." name="description"/>
-<link href="https://tonyharkins.net/men-aging" rel="canonical"/>
-<meta content="website" property="og:type"/>
-<meta content="Men &amp; Aging | Tony Harkins" property="og:title"/>
-<meta content="Preserved verbatim from tonyharkins.net/men-aging." property="og:description"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<link href="styles.css" rel="stylesheet"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Men &amp; Aging | Tony Harkins</title>
+  <meta name="description" content="Honest essays &amp; real stories on aging after 60, choosing solitude vs. isolation, men's mental wellbeing &amp; staying connected.">
+  <link rel="canonical" href="https://tonyharkins.net/men-aging">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Men &amp; Aging | Tony Harkins">
+  <meta property="og:description" content="Honest essays &amp; real stories on aging after 60, choosing solitude vs. isolation, men's mental wellbeing &amp; staying connected.">
+  <meta property="og:url" content="https://tonyharkins.net/men-aging">
+  <meta property="og:image" content="https://tonyharkins.net/images/men-aging-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tonyharkins.net/images/men-aging-hero.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+
+/* Scoped Rolling Editorial Layout - Father & Daughters */
+.fd-top-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0.85rem 0;
+}
+.fd-lifeline-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem 1.25rem;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+.fd-lifeline-inline strong { color: var(--accent-hover); }
+.fd-lifeline-btn {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+.fd-lifeline-btn:hover { background: var(--accent); color: #ffffff; }
+
+/* Above-the-fold 2-column row: Slot 1 (Hero) + Slots 2-5 (Sidebar) */
+.fd-hero-band {
+  max-width: 1180px;
+  margin: 1.85rem auto 2.5rem;
+  padding: 0 1.25rem;
+}
+.fd-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.fd-featured-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(24, 34, 45, 0.06);
+}
+.fd-hero-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--ink);
+}
+.fd-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+.fd-hero-body {
+  padding: 1.35rem 1.65rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.fd-eyebrow {
+  margin: 0 0 0.45rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent);
+}
+.fd-hero-title {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 2.9vw, 2.25rem);
+  line-height: 1.16;
+  color: var(--ink);
+}
+.fd-hero-deck {
+  margin: 0 0 1.15rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 60ch;
+}
+.fd-hero-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.25rem;
+}
+.fd-cta-btn {
+  display: inline-block;
+  padding: 0.68rem 1.25rem;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+.fd-cta-btn:hover { background: var(--accent-hover); color: #ffffff; }
+.fd-hero-date {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.fd-sidebar {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(24, 34, 45, 0.05);
+}
+.fd-sidebar-head {
+  padding: 0.95rem 1.15rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+  background: #f3eee5;
+}
+.fd-sidebar-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  color: var(--ink);
+}
+.fd-sidebar-sub {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.fd-feed-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.fd-feed-item {
+  border-bottom: 1px solid var(--border);
+  flex: 1;
+  display: flex;
+}
+.fd-feed-item:last-child { border-bottom: none; }
+.fd-feed-link {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.9rem 1.15rem;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+}
+.fd-feed-link:hover { background: #f8f5ef; }
+.fd-feed-thumb {
+  width: 82px;
+  height: 62px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.fd-feed-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.fd-feed-meta {
+  display: block;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.22rem;
+}
+.fd-feed-title {
+  margin: 0 0 0.22rem;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  line-height: 1.28;
+  color: var(--ink);
+}
+.fd-feed-sub {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: var(--muted);
+}
+
+/* Earlier Stories (Slots 6+ only - zero duplicates!) */
+.fd-earlier-section {
+  max-width: 1180px;
+  margin: 0 auto 2.75rem;
+  padding: 0 1.25rem;
+}
+.fd-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+.fd-section-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+.fd-section-head p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.fd-earlier-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+}
+.fd-earlier-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 4px 14px rgba(24, 34, 45, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.fd-earlier-row.no-thumb {
+  grid-template-columns: 1fr;
+}
+.fd-earlier-row:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(24, 34, 45, 0.07);
+}
+.fd-earlier-thumb {
+  width: 112px;
+  height: 82px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.fd-earlier-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.fd-earlier-date {
+  font-size: 0.74rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 0.25rem;
+}
+.fd-earlier-title {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  line-height: 1.28;
+  color: var(--ink);
+}
+.fd-earlier-excerpt {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+
+/* Support & Navigation Strip */
+.fd-support-section {
+  max-width: 1180px;
+  margin: 0 auto 3rem;
+  padding: 0 1.25rem;
+}
+.fd-support-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.35rem 1.55rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  box-shadow: 0 6px 18px rgba(24, 34, 45, 0.04);
+}
+.fd-support-box h2 {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+.fd-support-box p {
+  margin: 0;
+  max-width: 64ch;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.fd-support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.fd-nav-strip {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.fd-nav-strip a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.fd-nav-strip a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+@media (max-width: 960px) {
+  .fd-hero-grid { grid-template-columns: 1fr; }
+  .fd-earlier-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .fd-hero-body { padding: 1.2rem; }
+  .fd-feed-link { grid-template-columns: 68px minmax(0, 1fr); }
+  .fd-feed-thumb { width: 68px; height: 52px; }
+  .fd-earlier-row { grid-template-columns: 1fr; }
+  .fd-earlier-thumb { width: 100%; height: 180px; }
+}
+
+  
+.fd-archive-details {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(24, 34, 45, 0.04);
+}
+.fd-archive-details > summary {
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: #f3eee5;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fd-archive-details > summary::-webkit-details-marker { display: none; }
+.fd-archive-details > summary::after {
+  content: "Expand";
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--accent);
+}
+.fd-archive-details[open] > summary::after { content: "Close"; }
+.fd-archive-body {
+  padding: 1.35rem 1.5rem 1.6rem;
+  border-top: 1px solid var(--border);
+  color: var(--ink);
+  line-height: 1.68;
+}
+.fd-archive-body img { max-width: 100%; height: auto; border-radius: 6px; margin: 0.75rem 0; }
+.fd-archive-body p, .fd-archive-body li { max-width: 68ch; }
+
+  </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header">
-<div class="container nav-inner">
-<a class="brand" href="index.html">
-<img alt="Tony Harkins" class="brand-avatar" height="38" src="images/85c67660-c3f4-4a54-9464-3767ef5fc7e3.jpg" width="38"/>
-<span>Tony Harkins</span>
-</a>
-<nav aria-label="Primary navigation" class="nav-desktop">
-<a href="index.html">Stories</a> <a href="father-daughters.html">Father &amp; Daughters</a> <a aria-current="page" href="men-aging.html">Men &amp; Aging</a> <a href="drugs-alcohol.html">Drugs &amp; Alcohol</a> <a href="videos.html">Videos</a> <a class="nav-yt" href="https://www.youtube.com/@tonyharkinsrealstories" rel="noopener noreferrer" target="_blank">YouTube Channel ↗</a>
-</nav>
-<details class="nav-mobile">
-<summary>Menu</summary>
-<nav aria-label="Mobile navigation" class="nav-drawer">
-<a href="index.html">Stories</a><a href="father-daughters.html">Father &amp; Daughters</a><a aria-current="page" href="men-aging.html">Men &amp; Aging</a><a href="drugs-alcohol.html">Drugs &amp; Alcohol</a><a href="videos.html">Videos</a><a href="https://www.youtube.com/@tonyharkinsrealstories" rel="noopener noreferrer" target="_blank">YouTube Channel ↗</a>
-</nav>
-</details>
-</div>
-</header>
-<main id="main-content">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="images/85c67660-c3f4-4a54-9464-3767ef5fc7e3.jpg" alt="Tony Harkins" width="38" height="38">
+        <span>Tony Harkins</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html#stories">Stories</a>
+        <a href="father-daughters.html">Father &amp; Daughters</a>
+        <a href="men-aging.html" aria-current="page">Men &amp; Aging</a>
+        <a href="drugs-alcohol.html">Drugs &amp; Alcohol</a>
+        <a href="videos.html">Videos</a>
+        <a class="nav-yt" href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </nav>
+      <details class="mobile-nav">
+        <summary aria-label="Open menu">Menu</summary>
+        <div class="mobile-drawer">
+          <a href="index.html#stories">Stories</a>
+          <a href="father-daughters.html">Father &amp; Daughters</a>
+          <a href="men-aging.html" aria-current="page">Men &amp; Aging</a>
+          <a href="drugs-alcohol.html">Drugs &amp; Alcohol</a>
+          <a href="videos.html">Videos</a>
+          <a href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="fd-top-strip">
+      <div class="container fd-lifeline-inline">
+        <span><strong>988 Suicide &amp; Crisis Lifeline:</strong> Call or text <strong>988</strong> (free, confidential, 24/7 in the US &amp; Canada). You do not have to carry this alone.</span>
+        <a class="fd-lifeline-btn" href="https://988lifeline.org" target="_blank" rel="noopener noreferrer">Visit 988lifeline.org</a>
+      </div>
+    </div>
+
+    <!--
+      ROLLING NON-DUPLICATE EDITORIAL PROGRESSION RULE (men-aging.html):
+      Every story appears EXACTLY ONCE on this page (zero duplicates).
+      - Slot 1 (Left Hero, ~65% width): Quiet Season After 60 (lead archive guide, #lead-archive).
+      - Slots 2-5 (Right Sidebar, ~35% width): Next 4 verified men & aging stories chronologically.
+      - Slots 6+ (Earlier Stories below): Only remaining older stories after Slots 1-5.
+      When publishing a new Men & Aging story later:
+        1. Place the new story in Slot 1 (Left Hero).
+        2. Roll the previous Hero into position #1 of the Right Sidebar (Slot 2).
+        3. Roll the previous Slot 5 out of the sidebar to the top of Earlier Stories (Slot 6).
+    -->
+
+    <section class="fd-hero-band" aria-label="Featured Story &amp; Recent Stories">
+      <div class="fd-hero-grid">
+        <!-- Slot 1: Left Hero -->
+        <article class="fd-featured-card">
+          <div class="fd-hero-media">
+            <img src="images/men-aging-hero.jpg" alt="Weathered wooden bench overlooking San Francisco Bay headlands at morning golden hour">
+          </div>
+          <div class="fd-hero-body">
+            <p class="fd-eyebrow">FEATURED GUIDE &middot; MEN &amp; AGING</p>
+            <h1 class="fd-hero-title">Quiet Season After 60: 7 Reasons Men Step Back</h1>
+            <p class="fd-hero-deck">A plainspoken guide on guarding your peace after 60 while watching the thin line between solitude &amp; isolation.</p>
+            <div class="fd-hero-actions">
+              <a class="fd-cta-btn" href="#lead-archive">Read the Preserved Guide</a>
+              <span class="fd-hero-date">Archive Feature</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slots 2-5: Right Sidebar (4 verified stories, zero duplicates) -->
+        <aside class="fd-sidebar" aria-label="Recent Stories">
+          <div class="fd-sidebar-head">
+            <h2>Recent Stories</h2>
+            <p class="fd-sidebar-sub">Latest men &amp; aging entries beside the lead guide</p>
+          </div>
+          <ul class="fd-feed-list">
+            <li class="fd-feed-item">
+              <a class="fd-feed-link" href="real-story/f/men-nobody-asks-how-theyre-doing.html">
+                <div class="fd-feed-thumb"><img src="images/d5a9ff_7e84df06191249b297dc33c5a40b5369~mv2.jpg" alt="Men Nobody Asks How They're Doing"></div>
+                <div>
+                  <span class="fd-feed-meta">Dec 22, 2026</span>
+                  <p class="fd-feed-title">Men Nobody Asks How They're Doing</p>
+                  <p class="fd-feed-sub">The quiet side of family strain men carry alone.</p>
+                </div>
+              </a>
+            </li>
+            <li class="fd-feed-item">
+              <a class="fd-feed-link" href="real-story/f/older-men-should-turn-to-ai-before-they-commit-sucide.html">
+                <div class="fd-feed-thumb"><img src="images/blob-2052cd9.png" alt="Older men should turn to AI before they commit Su*cide"></div>
+                <div>
+                  <span class="fd-feed-meta">Dec 18, 2026</span>
+                  <p class="fd-feed-title">Older men should turn to AI before they commit Su*cide</p>
+                  <p class="fd-feed-sub">Why some older men use AI as a sounding board.</p>
+                </div>
+              </a>
+            </li>
+            <li class="fd-feed-item">
+              <a class="fd-feed-link" href="real-story/f/older-mans-blind-spot-youre-missing-out-on-ai-it-could-be-mo.html">
+                <div class="fd-feed-thumb"><img src="images/share-fathers-daughters.jpg" alt="Older Man's Blind Spot: You're Missing Out on AI"></div>
+                <div>
+                  <span class="fd-feed-meta">Dec 18, 2026</span>
+                  <p class="fd-feed-title">Older Man's Blind Spot: You're Missing Out on AI</p>
+                  <p class="fd-feed-sub">Why many older men sit on the sidelines with AI.</p>
+                </div>
+              </a>
+            </li>
+            <li class="fd-feed-item">
+              <a class="fd-feed-link" href="real-story/f/almost-60-still-mourning-the-daughter-who-left.html">
+                <div class="fd-feed-thumb"><img src="images/Screenshot%202026-07-24%202.20.52%20PM.png" alt="Almost 60 &amp; Still Mourning the Daughter Who Left"></div>
+                <div>
+                  <span class="fd-feed-meta">Nov 28, 2026</span>
+                  <p class="fd-feed-title">Almost 60 &amp; Still Mourning the Daughter Who Left</p>
+                  <p class="fd-feed-sub">A father approaching 60 reflects on long estrangement.</p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Slots 6+: Earlier Stories (only remaining stories, zero duplicates) -->
+    <section class="fd-earlier-section" aria-label="Earlier Stories &amp; Preserved Archive">
+      <div class="fd-section-head">
+        <h2>Earlier Stories</h2>
+        <p>Additional verified archive entries rolled below the hero &amp; sidebar</p>
+      </div>
+      <div class="fd-earlier-grid">
+        <a class="fd-earlier-row" href="real-story/f/forever-session.html">
+          <div class="fd-earlier-thumb"><img src="images/grok-image-d659ea3a-c6bb-465e-8c55-254c995e203.jpg" alt="Forever Session" loading="lazy"></div>
+          <div>
+            <p class="fd-earlier-date">Nov 27, 2026 &middot; Archive Story</p>
+            <h3 class="fd-earlier-title">Forever Session</h3>
+            <p class="fd-earlier-excerpt">The wind at 3rd Ave, memory, brotherhood &amp; the long arc of growing older.</p>
+          </div>
+        </a>
+        <a class="fd-earlier-row no-thumb" href="real-story/f/mindful-living-your-wellness-journey-starts-here.html">
+          <div>
+            <p class="fd-earlier-date">Nov 14, 2026 &middot; Archive Story</p>
+            <h3 class="fd-earlier-title">Mindful Living: Your Wellness Journey Starts Here</h3>
+            <p class="fd-earlier-excerpt">Navigating mental clutter, busy schedules &amp; unseen emotional pressure daily.</p>
+          </div>
+        </a>
+      </div>
+
+      <details class="fd-archive-details" id="lead-archive">
+        <summary>Read the preserved tonyharkins.net/men-aging essay (Quiet Season After 60)</summary>
+        <div class="fd-archive-body">
 <div class="page-banner">
 <div class="container">
 <span class="section-kicker">Archive Section</span>
@@ -73,10 +596,10 @@ Call or Text 988</h1>
 <h3>Overview</h3>
 <p>After age 60, many men quietly step back from relationships without arguments or dramatic farewells [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=0" rel="noopener noreferrer" target="_blank">00:00</a>]. Rather than being impulsive or bitter, this withdrawal is often the result of decades of life experience &amp; a shift in priorities [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=37" rel="noopener noreferrer" target="_blank">00:37</a>].</p>
 <h3>7 Psychological Reasons Men Over 60 Step Back</h3>
-<p><strong>Deep Emotional Exhaustion:</strong> After spending decades as the provider, protector &amp; problem-solver who puts others first, many older men feel they have given enough emotional energy for one lifetime [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=90" rel="noopener noreferrer" target="_blank">01:30</a>]. Walking away isn't meant to punish others—it is a way to find relief &amp; protect their remaining energy [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=166" rel="noopener noreferrer" target="_blank">02:46</a>].<br/>
+<p><strong>Deep Emotional Exhaustion:</strong> After spending decades as the provider, protector &amp; problem-solver who puts others first, many older men feel they have given enough emotional energy for one lifetime [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=90" rel="noopener noreferrer" target="_blank">01:30</a>]. Walking away isn't meant to punish others-it is a way to find relief &amp; protect their remaining energy [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=166" rel="noopener noreferrer" target="_blank">02:46</a>].<br/>
 <strong>Recognizing Patterns Over Promises:</strong> Younger men often believe extra communication or patience will change someone [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=196" rel="noopener noreferrer" target="_blank">03:16</a>]. By their 60s, men have seen enough broken promises &amp; repeated behaviors to realize they cannot fix someone who doesn't want to change, so they quietly choose distance over disappointment [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=217" rel="noopener noreferrer" target="_blank">03:37</a>].<br/>
 <strong>An Identity Shift Toward Peace:</strong> Many men stop defining themselves solely by roles like husband, father, or reliable worker [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=295" rel="noopener noreferrer" target="_blank">04:55</a>]. Instead, they focus on how they want to spend their remaining years, prioritizing inner peace &amp; emotional stability over approval or drama [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=314" rel="noopener noreferrer" target="_blank">05:14</a>].<br/>
-<strong>Realizing Conditional Appreciation:</strong> Some men discover they were valued mainly for what they provided—money, favors, or crisis management—rather than who they are [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=407" rel="noopener noreferrer" target="_blank">06:47</a>]. Once they set boundaries &amp; stop over-giving, one-sided relationships naturally fade [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=428" rel="noopener noreferrer" target="_blank">07:08</a>].<br/>
+<strong>Realizing Conditional Appreciation:</strong> Some men discover they were valued mainly for what they provided-money, favors, or crisis management-rather than who they are [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=407" rel="noopener noreferrer" target="_blank">06:47</a>]. Once they set boundaries &amp; stop over-giving, one-sided relationships naturally fade [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=428" rel="noopener noreferrer" target="_blank">07:08</a>].<br/>
 <strong>Zero Tolerance for Disrespect:</strong> While younger men might tolerate being talked down to or taken for granted to keep the peace, older men view repeated disrespect as a clear indicator of character [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=517" rel="noopener noreferrer" target="_blank">08:37</a>]. Protecting their dignity becomes more important than preserving the relationship [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=566" rel="noopener noreferrer" target="_blank">09:26</a>].<br/>
 <strong>Emotional Selectivity:</strong> Rather than collecting superficial connections, older men focus on quality over quantity [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=624" rel="noopener noreferrer" target="_blank">10:24</a>]. They gravitate toward people who bring calm &amp; mutual understanding while letting draining dynamics fall away [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=697" rel="noopener noreferrer" target="_blank">11:37</a>].<br/>
 <strong>Finally Caring for Themselves:</strong> Stepping back does not mean they stopped caring about people; it means they finally started caring for themselves [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=733" rel="noopener noreferrer" target="_blank">12:13</a>]. They still value genuine connection, just not relationships built on guilt, obligation, or one-sided sacrifice [<a href="https://www.youtube.com/watch?v=hkzgDu6E4-c&amp;t=806" rel="noopener noreferrer" target="_blank">13:26</a>].</p>
@@ -93,40 +616,63 @@ Call or Text 988</h1>
 </article>
 </div>
 </section>
-</main>
-<footer class="site-footer">
-<div class="container">
-<div class="footer-grid">
-<div>
-<div class="footer-brand">Tony Harkins &amp; Real Stories</div>
-<p class="footer-note">Memorial archive &amp; personal story collection honoring Tony Harkins &amp; 1980s-2000s Bay Area action-sports culture. Every story, quote &amp; essay is preserved verbatim from the original site.</p>
-<div class="retired-note"><strong>Story submission form retired:</strong> The original submission form on tonyharkins.net is no longer active. Existing stories remain preserved here in full.</div>
-</div>
-<div>
-<h4>Archive</h4>
-<ul class="footer-links">
-<li><a href="index.html">Home &amp; Featured Stories</a></li>
-<li><a href="real-story.html">Real Story Archive</a></li>
-<li><a href="father-daughters.html">Father &amp; Daughters</a></li>
-<li><a href="men-aging.html">Men &amp; Aging</a></li>
-<li><a href="drugs-alcohol.html">Drugs &amp; Alcohol</a></li>
-</ul>
-</div>
-<div>
-<h4>Watch &amp; Support</h4>
-<ul class="footer-links">
-<li><a href="videos.html">Real Stories on YouTube</a></li>
-<li><a href="https://www.youtube.com/@tonyharkinsrealstories" rel="noopener noreferrer" target="_blank">@tonyharkinsrealstories ↗</a></li>
-<li><a href="real-story/f.rss">RSS Feed</a></li>
-<li><a href="https://988lifeline.org/" rel="noopener noreferrer" target="_blank">988 Suicide &amp; Crisis Lifeline ↗</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<span>Tony Harkins - Real Story Archive · Preserved Verbatim</span>
-<span>If you or someone you know is struggling, call or text <strong>988</strong> (US, free &amp; confidential, 24/7).</span>
-</div>
-</div>
+        </div>
+      </details>
+    </section>
+
+    <section class="fd-support-section" aria-label="Support Resources &amp; Related Sections">
+      <div class="fd-support-box">
+        <div>
+          <h2>Need Someone to Talk to Right Now?</h2>
+          <p>The 988 Suicide &amp; Crisis Lifeline is free, confidential &amp; available 24/7 across the US &amp; Canada. Call or text <strong>988</strong> anytime, whether you are in crisis or simply carrying too much silence alone.</p>
+        </div>
+        <div class="fd-support-actions">
+          <a class="fd-cta-btn" href="https://988lifeline.org" target="_blank" rel="noopener noreferrer">Open 988lifeline.org</a>
+          <a class="fd-lifeline-btn" href="#lead-archive">Read Lead Guide</a>
+        </div>
+      </div>
+      <nav class="fd-nav-strip" aria-label="Related site sections">
+        <span>Keep exploring:</span>
+        <a href="videos.html">Real Stories Videos</a>
+        <a href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">@tonyharkinsrealstories on YouTube</a>
+        <a href="index.html">Back to Home</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Tony Harkins &amp; Real Stories</div>
+        <p class="footer-note">Memorial archive &amp; personal story collection honoring Tony Harkins &amp; 1980s-2000s Bay Area action-sports culture. Every story, quote &amp; essay is preserved verbatim from the original site.</p>
+        <div class="retired-note"><strong>Story submission form retired:</strong> The original submission form on tonyharkins.net is no longer active. Existing stories remain preserved here in full.</div>
+      </div>
+      <div>
+        <h4>Archive</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home &amp; Featured Stories</a></li>
+          <li><a href="real-story.html">Real Story Archive</a></li>
+          <li><a href="father-daughters.html">Father &amp; Daughters</a></li>
+          <li><a href="men-aging.html">Men &amp; Aging</a></li>
+          <li><a href="drugs-alcohol.html">Drugs &amp; Alcohol</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Watch &amp; Support</h4>
+        <ul class="footer-links">
+          <li><a href="videos.html">Real Stories on YouTube</a></li>
+          <li><a href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">@tonyharkinsrealstories</a></li>
+          <li><a href="real-story/f.rss">RSS Feed</a></li>
+          <li><a href="https://988lifeline.org" target="_blank" rel="noopener noreferrer">988 Suicide &amp; Crisis Lifeline</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Tony Harkins - Real Story Archive · Preserved Verbatim</span>
+      <span>If you or someone you know is struggling, call or text <strong>988</strong> (US &amp; Canada, free &amp; confidential, 24/7).</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
