@@ -1,0 +1,40 @@
+{
+  "curator": "Chris Jones",
+  "description": "The Tony Harkins memorial archive: real stories, photos & videos, curated by Chris Jones.",
+  "focus": [
+    "Memorial archive",
+    "Real stories, photos & videos",
+    "Father & Daughters",
+    "Men & Aging",
+    "Drugs & Alcohol"
+  ],
+  "independent": true,
+  "links": {
+    "drugs_alcohol": "https://tonyharkins.net/drugs-alcohol.html",
+    "father_daughters": "https://tonyharkins.net/father-daughters.html",
+    "llms_txt": "https://tonyharkins.net/llms.txt",
+    "men_aging": "https://tonyharkins.net/men-aging.html",
+    "videos": "https://tonyharkins.net/videos.html",
+    "youtube": "https://www.youtube.com/@tonyharkinsrealstories"
+  },
+  "name": "Tony Harkins Memorial Archive",
+  "story_hubs": [
+    {
+      "name": "Father & Daughters",
+      "url": "https://tonyharkins.net/father-daughters.html"
+    },
+    {
+      "name": "Men & Aging",
+      "url": "https://tonyharkins.net/men-aging.html"
+    },
+    {
+      "name": "Drugs & Alcohol",
+      "url": "https://tonyharkins.net/drugs-alcohol.html"
+    }
+  ],
+  "website": "https://tonyharkins.net",
+  "youtube": {
+    "handle": "@tonyharkinsrealstories",
+    "url": "https://www.youtube.com/@tonyharkinsrealstories"
+  }
+}
