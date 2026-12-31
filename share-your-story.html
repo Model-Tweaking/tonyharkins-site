@@ -236,12 +236,12 @@
           <p>Every submission is emailed to the curator &amp; read before anything happens to it. Stories chosen for publication appear here &amp; on the Substack, with names handled exactly the way you ask.</p>
         </div>
 
-        <form class="story-form" action="https://formsubmit.co/chrisluckey@muse.ai" method="POST">
-          <input type="hidden" name="_subject" value="New story submission — Tony Harkins + Real Stories">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://tonyharkins.net/share-your-story.html?sent=1">
-          <input type="text" name="_honey" style="display:none">
+        <form class="story-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="b2c4d3d0-0371-4ad8-bcb0-730848de10ca">
+          <input type="hidden" name="subject" value="New story submission — Tony Harkins + Real Stories">
+          <input type="hidden" name="from_name" value="Tony Harkins + Real Stories — story form">
+          <input type="hidden" name="redirect" value="https://tonyharkins.net/share-your-story.html?sent=1">
+          <input type="checkbox" name="botcheck" style="display:none">
 
           <label for="f-story">Your story</label>
           <textarea id="f-story" name="story" required placeholder="Start anywhere. The middle is fine."></textarea>
