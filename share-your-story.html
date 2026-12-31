@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share Your Story | Tony Harkins</title>
+  <meta name="description" content="We have received many stories. We have not heard from you. Share yours — anonymously if you want — & it will be read, reviewed & considered for publication on Tony Harkins + Real Stories.">
+  <link rel="canonical" href="https://tonyharkins.net/share-your-story.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Share Your Story | Tony Harkins">
+  <meta property="og:description" content="We have received many stories. We have not heard from you. Share yours — anonymously if you want.">
+  <meta property="og:url" content="https://tonyharkins.net/share-your-story.html">
+  <meta property="og:image" content="https://tonyharkins.net/images/men-in-the-parking-lot-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tonyharkins.net/images/men-in-the-parking-lot-hero.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+.fd-top-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0.9rem 0;
+}
+.fd-lifeline-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.fd-lifeline-inline strong { color: var(--accent-hover); }
+.fd-lifeline-btn {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+.fd-lifeline-btn:hover { background: var(--accent); color: #ffffff; }
+.story-hero-wrap {
+  max-width: 980px;
+  margin: 2rem auto 0;
+  padding: 0 1.25rem;
+}
+.story-back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.story-back:hover { color: var(--accent-hover); text-decoration: underline; }
+.story-hero-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--ink);
+  box-shadow: 0 10px 28px rgba(24, 34, 45, 0.08);
+}
+.story-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+.story-hero-caption {
+  margin: 0.55rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.article-shell {
+  max-width: 820px;
+  margin: 1.75rem auto 3rem;
+  padding: 0 1.25rem;
+}
+.article-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: clamp(1.6rem, 3.2vw, 2.75rem);
+  box-shadow: 0 8px 24px rgba(24, 34, 45, 0.05);
+}
+.essay-eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--accent);
+}
+.essay-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.5vw, 2.65rem);
+  line-height: 1.15;
+  color: var(--ink);
+}
+.essay-subtitle {
+  margin: 0 0 1.15rem;
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 60ch;
+}
+.article-prose { max-width: 68ch; }
+.article-prose p {
+  line-height: 1.65;
+  margin: 0 0 1rem;
+}
+.sent-banner {
+  display: none;
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+}
+.sent-banner strong { color: var(--accent-hover); }
+.story-form { margin-top: 1.75rem; }
+.story-form label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 1.25rem 0 0.4rem;
+  color: var(--ink);
+}
+.story-form .hint {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0 0 0.4rem;
+}
+.story-form textarea,
+.story-form input[type="text"],
+.story-form input[type="email"],
+.story-form select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  font-size: 1rem;
+  background: #ffffff;
+  color: var(--ink);
+}
+.story-form textarea { min-height: 220px; resize: vertical; }
+.story-form button[type="submit"] {
+  margin-top: 1.6rem;
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.story-form button[type="submit"]:hover { background: var(--accent-hover); }
+.form-note {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-avatar" src="images/85c67660-c3f4-4a54-9464-3767ef5fc7e3.jpg" alt="Tony Harkins" width="38" height="38">
+        <span>Tony Harkins</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="index.html#stories">Stories</a>
+        <a href="father-daughters.html">Father &amp; Daughters</a>
+        <a href="men-aging.html">Men &amp; Aging</a>
+        <a href="drugs-alcohol.html">Drugs &amp; Alcohol</a>
+        <a href="videos.html">Videos</a>
+        <a class="nav-yt" href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </nav>
+      <details class="nav-mobile">
+        <summary aria-label="Open menu">Menu</summary>
+        <div class="nav-drawer">
+          <a href="index.html#stories">Stories</a>
+          <a href="father-daughters.html">Father &amp; Daughters</a>
+          <a href="men-aging.html">Men &amp; Aging</a>
+          <a href="drugs-alcohol.html">Drugs &amp; Alcohol</a>
+          <a href="videos.html">Videos</a>
+          <a href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <div class="fd-top-strip">
+    <div class="container fd-lifeline-inline">
+      <span><strong>Struggling right now?</strong> This page is for stories, not emergencies. Call or text <strong>988</strong> — free, confidential, 24/7.</span>
+      <a class="fd-lifeline-btn" href="https://988lifeline.org" target="_blank" rel="noopener noreferrer">988 Lifeline</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="story-hero-wrap">
+      <a class="story-back" href="index.html">&larr; Back to the archive</a>
+      <div class="story-hero-media">
+        <img src="images/men-in-the-parking-lot-hero.jpg" alt="Older men with coffee in a parking lot at first light">
+      </div>
+      <p class="story-hero-caption">The lot, first light. Every man in it has a story. Most have never told it.</p>
+    </div>
+
+    <div class="article-shell">
+      <article class="article-card">
+        <p class="essay-eyebrow">Share Your Story</p>
+        <h1 class="essay-title">We&rsquo;ve received many stories. We haven&rsquo;t heard from you.</h1>
+        <p class="essay-subtitle">Tony Harkins + Real Stories exists so older men stop carrying it alone. The stories here came from the lot, the launch &amp; the kitchen table. Yours can come from wherever you are.</p>
+
+        <div class="sent-banner" id="sent-banner"><strong>Thank you.</strong> Your story arrived. It will be read by a human, reviewed &amp; answered if you left an email. Nothing is published without the permission you picked below.</div>
+
+        <div class="article-prose">
+          <p>Write it plain. A morning that went wrong. A friend who went quiet. The job, the divorce, the diagnosis, the kid who does not call — or the day something finally turned. It does not need to be long &amp; it does not need to be polished. It needs to be true.</p>
+          <p><strong>You can stay anonymous.</strong> Leave the name &amp; email boxes empty &amp; your story arrives with nothing attached to it but the words. Use a first name, initials, or a name only the lot would know. Your call, on every line.</p>
+          <p>Every submission is emailed to the curator &amp; read before anything happens to it. Stories chosen for publication appear here &amp; on the Substack, with names handled exactly the way you ask.</p>
+        </div>
+
+        <form class="story-form" action="https://formsubmit.co/chrisluckey@muse.ai" method="POST">
+          <input type="hidden" name="_subject" value="New story submission — Tony Harkins + Real Stories">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_next" value="https://tonyharkins.net/share-your-story.html?sent=1">
+          <input type="text" name="_honey" style="display:none">
+
+          <label for="f-story">Your story</label>
+          <textarea id="f-story" name="story" required placeholder="Start anywhere. The middle is fine."></textarea>
+
+          <label for="f-credit">Name, initials, or leave blank to stay anonymous</label>
+          <input type="text" id="f-credit" name="credit" placeholder="Anonymous is a complete answer.">
+
+          <label for="f-email">Email <span style="font-weight:400">(optional)</span></label>
+          <p class="hint">Only if you want a reply. It is never published &amp; never shared.</p>
+          <input type="email" id="f-email" name="email" placeholder="you@example.com">
+
+          <label for="f-permission">May we publish it?</label>
+          <select id="f-permission" name="permission">
+            <option value="Publish it, with my name as given" selected>Publish it, with my name as given</option>
+            <option value="Publish it anonymously, light edits OK">Publish it anonymously — light edits are fine</option>
+            <option value="Read it only, do not publish">Read it only — do not publish</option>
+          </select>
+
+          <button type="submit">Send my story</button>
+
+          <p class="form-note">Submissions go to the curator of Tony Harkins + Real Stories for review. Publication is a human decision, made story by story. If you are in crisis, this form is not the place — call or text <strong>988</strong> any time, or call 911 if there is immediate danger.</p>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Tony Harkins &amp; Real Stories</div>
+        <p class="footer-note">Memorial archive &amp; personal story collection honoring Tony Harkins &amp; 1980s-2000s Bay Area action-sports culture. Every story, quote &amp; essay is preserved verbatim from the original site.</p>
+        <div class="retired-note"><strong>Share your story:</strong> The story submission page is open — <a href="share-your-story.html">share yours, anonymously if you want</a>. Existing stories remain preserved here in full.</div>
+      </div>
+      <div>
+        <h4>Archive</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home &amp; Featured Stories</a></li>
+          <li><a href="real-story.html">Real Story Archive</a></li>
+          <li><a href="father-daughters.html">Father &amp; Daughters</a></li>
+          <li><a href="men-aging.html">Men &amp; Aging</a></li>
+          <li><a href="drugs-alcohol.html">Drugs &amp; Alcohol</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Watch &amp; Support</h4>
+        <ul class="footer-links">
+          <li><a href="videos.html">Real Stories on YouTube</a></li>
+          <li><a href="https://www.youtube.com/@tonyharkinsrealstories" target="_blank" rel="noopener noreferrer">@tonyharkinsrealstories</a></li>
+          <li><a href="real-story/f.rss">RSS Feed</a></li>
+          <li><a href="https://988lifeline.org" target="_blank" rel="noopener noreferrer">988 Suicide &amp; Crisis Lifeline</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Tony Harkins - Real Story Archive &middot; Preserved Verbatim</span>
+      <span>If you or someone you know is struggling, call or text <strong>988</strong> (US &amp; Canada, free &amp; confidential, 24/7).</span>
+    </div>
+  </div>
+</footer>
+<script>
+if (new URLSearchParams(window.location.search).get('sent') === '1') {
+  var b = document.getElementById('sent-banner');
+  if (b) { b.style.display = 'block'; b.scrollIntoView({behavior: 'smooth', block: 'center'}); }
+}
+</script>
+</body>
+</html>
